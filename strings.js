@@ -20,3 +20,12 @@ console.log(fileName.endsWith(".docx")); // false
 
 let ofname = " i'm a boy  ";
 console.log(ofname.trimRight());
+
+
+const extractExample = "esther";
+console.log(extractExample.slice(0, 3)); //"est"
+console.log(extractExample.slice()); // "her"
+console.log(extractExample.slice(-3)); // "her"
+console.log(extractExample.substring(0, 3)); // "est"
+console.log(extractExample.substring(3)); // "her"
+console.log(extractExample.substring(-3)); // "esther" (negative index treated as 0)
