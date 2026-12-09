@@ -1,3 +1,4 @@
+//example of an object
 const obj = {
     name: 'sheddy',
     gender : 'male',
@@ -26,7 +27,7 @@ console.log(student)
 student.course = "node.js"
 console.log(student)
 student.friends = ["john" , "joe" , "mohh"]
-console.log(students)
+console.log(student)
 delete student.year;
 console.log(student)
 
@@ -42,6 +43,9 @@ let hisSalary = employee.salary;
 let hisCity = employee.city;
 
 const { name:userName, role: job, salary, city} = employee
+
+
+
 let DNA = {
     gender : "XY",
     complexion : "dark"

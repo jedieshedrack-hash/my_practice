@@ -8,7 +8,7 @@ try {
     console.log(result);
     undefinedfunction(); //this will cause an error
     console.log("this line will not run");
-}catch(error){
+}catch(error){ 
     //this runs only if something goes wrong
     console.log("an error occured " + error.message + error.name);
 }

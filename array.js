@@ -70,4 +70,4 @@ console.log(findIndexofDark)
 //reduce method
 const nums = [700, 300, 500, 1000, 2000]
 const sum = nums.reduce((accumulator, currentValue) => accumulator - currentValue, 0)
-console.log(sum)
+console.log(sum) 
